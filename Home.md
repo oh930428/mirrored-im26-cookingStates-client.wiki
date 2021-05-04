@@ -1,17 +1,25 @@
-Welcome to the mirrored-im26-cookingStates-client wiki!
-- [Home](https://github.com/codestates/im26-cookingStates-client/wiki)
+![CookingStates-logo1](https://user-images.githubusercontent.com/74342611/111424875-b420d880-8735-11eb-8b0e-0748a840a601.png)
 
-- [Team](https://github.com/codestates/im26-cookingStates-client/wiki/%ED%8C%80-%EC%86%8C%EA%B0%9C) 
-  - ["쿠치 코킹" 팀 룰](https://github.com/codestates/im26-cookingStates-client/wiki/%22%EC%BF%A0%EC%B9%98-%EC%BD%94%ED%82%B9%22-%ED%8C%80-%EB%A3%B0)
-- Planning
-  - [요구사항](https://github.com/codestates/im26-cookingStates-client/wiki/Requirements)
-  - [DB Schema](https://github.com/codestates/im26-cookingStates-client/wiki/DB-schema)
-  - [Prototype](https://github.com/codestates/im26-cookingStates-client/wiki/Prototype)
-  - [Wireframe](https://github.com/codestates/im26-cookingStates-client/wiki/Wireframe)
-  - [Final Web View](https://github.com/codestates/im26-cookingStates-client/wiki/Final-App-View)
-  - [API](https://github.com/codestates/im26-cookingStates-client/wiki/API)
-  - [FlowChart](https://github.com/codestates/im26-cookingStates-client/wiki/FlowChart)
+# About
 
-- Reference
+코로나로 인해 야외활동이 제한되고 집에서 머무는 시간이 비약적으로 상승했다.
 
-- etc
+이에 따라 식사를 집에서 해결하는 경우가 빈번해졌다. 배달음식을 통해 주린배를 채우다보니 문득
+
+'배달 음식, 돈도 많이 나가는데 한번 직접 해먹어 볼까?' 라는 생각이 든다.
+
+발걸음을 옮겨 부엌으로 향하니 할 수 있는 요리가 라면 하나 뿐이네.
+
+코드 스테이츠에서 코드를 진짜 잘 가르쳐주던데 혹시 요리는 그런게 없을까? 😳
+
+...
+
+...
+
+...
+
+**있습니다!!**
+
+기본적인 요리 방법부터 차근차근 배워나가는 👏大 요린이 탈출 프로젝트👍
+
+🍳 🍲 🥧 🍙 _**쿠킹 스테이츠**_ 🍚 🍜 🥘 🥙 에서 여러분들의 요리실력을 키워나가 보세요 👩‍🍳🧑‍🍳👨‍🍳
